@@ -1,3 +1,5 @@
+![Menu Items](img/img_pluginMenuItems.png)
+
 There are a few custom menu items for the Thingspeak plugin:
 
 Enable/Disable All Devices
