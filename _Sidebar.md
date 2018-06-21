@@ -10,6 +10,7 @@
 [faqs](https://github.com/DaveL17/BikeShare/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/BikeShare/wiki/installation)  
 [menu items](https://github.com/DaveL17/BikeShare/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/BikeShare/wiki/privacy)  
 [requirements](https://github.com/DaveL17/BikeShare/wiki/requirements)  
 [scripting](https://github.com/DaveL17/BikeShare/wiki/scripting)  
 [triggers](https://github.com/DaveL17/BikeShare/wiki/triggers)  
