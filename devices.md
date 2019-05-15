@@ -1,4 +1,4 @@
-![Plugin Configuration](img/img_BikeShareDeviceConfig.png)
+![Plugin Configuration](img/img_bike_share_device_config.png)
 
 There is presently one type of BikeShare device. Each device represents 
 one station within the bike sharing service (stations represent each 

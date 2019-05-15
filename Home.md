@@ -1,4 +1,4 @@
-![BikeShare Logo](img/img_BikeShareLogo.png)
+![BikeShare Logo](img/img_bike_share_logo.png)
 
 The BikeShare plugin allows users to create Indigo Home Control Server 
 devices representing Bike sharing service locations. Individual devices 

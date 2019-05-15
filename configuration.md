@@ -1,4 +1,4 @@
-![Plugin Configuration](img/img_BikeShareConfig.png)
+![Plugin Configuration](img/img_bike_share_config.png)
 
 There are a few custom menu items for the Thingspeak plugin:
 
