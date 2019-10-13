@@ -1,6 +1,6 @@
 ![Plugin Configuration](img/img_bike_share_config.png)
 
-There are a few custom menu items for the Thingspeak plugin:
+There are a few custom menu items for the Bike Share plugin:
 
 - *Language*  
 The GBFS standard allows for sharing services to provide their data in
