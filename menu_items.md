@@ -1,10 +1,10 @@
 ![Menu Items](img/img_plugin_menu_items.png)
 
-There are a few custom menu items for the Thingspeak plugin:
+There are a few custom menu items for the Bike Share plugin:
 
-- *Disable/Enable All Devices*  
+- *Disable/Enable All Plugin Devices*  
 These two menus items can be used to quickly enable (or disable) all 
-Bikeshare plugin devices.
+Bike Share plugin devices.
 
 - *Refresh Data Now*  
 This menu item will cause the plugin to initiate a refresh cycle outside the 

@@ -1,6 +1,6 @@
 **_Privacy Statement_**  
 
-The Matplotlib plugin does not collect or remotely maintain any user 
+The Bike Share plugin does not collect or remotely maintain any user 
 information. Any user information is maintained locally on the users' 
 machine. 
 
