@@ -14,7 +14,7 @@
   you want to use. Create a device for the bike station you want to 
   track. There is no limit to the number of station/devices you can 
   have. The station names are automatically picked up from the service, 
-  so they will always be up to date. There is a device state called 
+  so they will always be up-to-date. There is a device state called 
   "dataAge" which will give some indication of how current the data are.
   Bike Share is compatible with local bike sharing services that 
   subscribe to a specific, standard data sharing format (see below). 

@@ -7,11 +7,11 @@ There are a few custom menu items for the Bike Share plugin:
   multiple languages. The plugin supports this feature. Please note that
   the plugin merely presents the data as delivered by the API and does not
   provide any language translation services on its own. It is up to the
-  sharing service to provide multi-lingual data.
+  sharing service to provide multilingual data.
 
 ### System
   The Bike Share plugin supports a select group of bike sharing services that 
-  provide data in a particular format. The drop down menu provides all known 
+  provide data in a particular format. The dropdown menu provides all known 
   sharing services that are compatible with the plugin. This can include
   bicycles, scooters and other sharing services.
 
