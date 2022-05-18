@@ -1,8 +1,10 @@
-![BikeShare Logo](img/img_bike_share_logo.png)
+# ![Logo](https://github.com/DaveL17/BikeShare/wiki/img/img_bike_share_logo.png)
+# ![shield](https://img.shields.io/github/release/DaveL17/BikeShare.svg) ![indigo-version](https://img.shields.io/badge/Indigo-2022.0.1-blueviolet.svg) ![indigo-version](https://img.shields.io/badge/Python-3.10-darkgreen.svg)
 
-The Bike Share plugin allows users to create Indigo Home Control Server 
-devices representing Bike sharing service locations. Individual devices 
-contain data such as station location and number of available bikes.
+The BikeShare plugin allows users to create Indigo Home Control Server 
+devices representing Bike sharing service locations. Individual 
+devices contain data such as station location and number of available 
+bikes.
 
-Notes: The Bike Share plugin requires access to the Internet in order to 
-work with the bike sharing services that the plugin supports.
+Notes: The BikeShare plugin requires access to the Internet in order 
+to work with the bike sharing services that the plugin supports.

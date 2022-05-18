@@ -1,6 +1,42 @@
 ![Menu Items](img/img_plugin_menu_items.png)
 
-  There are a few custom menu items for the Bike Share plugin:
+The following description assumes that you have the plugin enabled in
+Indigo.
+
+### Disable  
+Select this option to disable the plugin.
+
+### Reload  
+Select this option to reload the plugin.
+
+### Reload in Debugger  
+Select this option to reload the plugin in debugging mode. *This option
+will only appear when debugging menus are activated from the Indigo 
+"Manage Plugins" menu*.
+
+### Reload in Interactive Shell  
+  Select this option to load the plugin in interactive shell mode. *This 
+  option will only appear when debugging menus are activated from the Indigo 
+  "Manage Plugins" menu*.
+
+---
+
+### Configure...
+  Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/BikeShare/wiki/configuration).
+
+### Show in Plugin Store...
+  Select this option to navigate to the Indigo Plugin Store page for the 
+  BikeShare plugin. If the Indigo client instead says "Incompatible Version 
+  Available", that means that the latest version of the BikeShare plugin
+  within the Indigo Plugin Store is not compatible with your version of Indigo.
+
+### Copy Plugin ID
+  This will copy the plugin's Indigo ID to the clipboard. (It's `com.fogbert.indigoplugin.bikeShare`)
+
+### About Bike Share v2022.0.1 
+  (or whatever version you're running.)
+
+  Clicking that menu item will send you to this wiki.
 
 ### Disable/Enable All Plugin Devices  
   These two menus items can be used to quickly enable (or disable) all 

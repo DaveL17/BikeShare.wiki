@@ -2,7 +2,6 @@
 [actions](https://github.com/DaveL17/BikeShare/wiki/actions)  
 [bug reports](https://github.com/DaveL17/BikeShare/wiki/features_and_bugs)  
 [configuration](https://github.com/DaveL17/BikeShare/wiki/configuration)  
-[control pages](https://github.com/DaveL17/BikeShare/wiki/control_pages)  
 [devices](https://github.com/DaveL17/BikeShare/wiki/devices)  
 [download](https://github.com/DaveL17/BikeShare/releases)  
 [feature requests](https://github.com/DaveL17/BikeShare/wiki/features_and_bugs)  
