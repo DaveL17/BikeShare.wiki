@@ -4,10 +4,11 @@ There are a few custom menu items for the Bike Share plugin:
 
 ### Language
   The GBFS standard allows for sharing services to provide their data in
-  multiple languages. The plugin supports this feature. Please note that
-  the plugin merely presents the data as delivered by the API and does not
-  provide any language translation services on its own. It is up to the
-  sharing service to provide multilingual data.
+  multiple languages. The plugin supports this feature. 
+  
+> [!NOTE]
+> Please note that the plugin merely presents the data as delivered by the API and does not provide any language 
+> translation services on its own. It is up to the sharing service to provide multilingual data.
 
 ### System
   The Bike Share plugin supports a select group of bike sharing services that 
