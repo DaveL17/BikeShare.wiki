@@ -1,7 +1,6 @@
 ![Menu Items](img/img_plugin_menu_items.png)
 
-The following description assumes that you have the plugin enabled in
-Indigo.
+The following description assumes that you have the plugin enabled in Indigo.
 
 ### Disable  
 Select this option to disable the plugin.
@@ -10,14 +9,12 @@ Select this option to disable the plugin.
 Select this option to reload the plugin.
 
 ### Reload in Debugger  
-Select this option to reload the plugin in debugging mode. *This option
-will only appear when debugging menus are activated from the Indigo 
-"Manage Plugins" menu*.
+Select this option to reload the plugin in debugging mode. *This option will only appear when debugging menus are
+activated from the Indigo "Manage Plugins" menu*.
 
 ### Reload in Interactive Shell  
-  Select this option to load the plugin in interactive shell mode. *This 
-  option will only appear when debugging menus are activated from the Indigo 
-  "Manage Plugins" menu*.
+  Select this option to load the plugin in interactive shell mode. *This option will only appear when debugging menus
+  are activated from the Indigo "Manage Plugins" menu*.
 
 ---
 
@@ -25,10 +22,9 @@ will only appear when debugging menus are activated from the Indigo
   Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/BikeShare/wiki/configuration).
 
 ### Show in Plugin Store...
-  Select this option to navigate to the Indigo Plugin Store page for the 
-  BikeShare plugin. If the Indigo client instead says "Incompatible Version 
-  Available", that means that the latest version of the BikeShare plugin
-  within the Indigo Plugin Store is not compatible with your version of Indigo.
+  Select this option to navigate to the Indigo Plugin Store page for the BikeShare plugin. If the Indigo client instead
+  says "Incompatible Version Available", that means that the latest version of the BikeShare plugin within the Indigo
+  Plugin Store is not compatible with your version of Indigo.
 
 ### Copy Plugin ID
   This will copy the plugin's Indigo ID to the clipboard. (It's `com.fogbert.indigoplugin.bikeShare`)
@@ -39,15 +35,11 @@ will only appear when debugging menus are activated from the Indigo
   Clicking that menu item will send you to this wiki.
 
 ### Disable/Enable All Plugin Devices  
-  These two menus items can be used to quickly enable (or disable) all 
-  Bike Share plugin devices.
+  These two menus items can be used to quickly enable (or disable) all Bike Share plugin devices.
 
 ### Refresh Data Now  
-  This menu item will cause the plugin to initiate a refresh cycle outside the 
-  scheduled update.
+  This menu item will cause the plugin to initiate a refresh cycle outside the scheduled update.
 
 ### Write Data to File  
-  This menu item will reach out to the bike sharing service, download the 
-  latest JSON data, and write it to a file on the server machine. The file 
-  name and location will be written to the Indigo log.
-
+  This menu item will reach out to the bike sharing service, download the latest JSON data, and write it to a file on
+  the server machine. The file name and location will be written to the Indigo log.

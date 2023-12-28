@@ -5,4 +5,5 @@ The BikeShare plugin allows users to create Indigo Domotics Smarthome devices re
 locations. Individual devices contain data such as station location and number of available bikes.
 
 > [!NOTE]
-> The BikeShare plugin requires access to the Internet in order to work with the bike sharing services that the plugin supports.
+> The BikeShare plugin requires access to the Internet in order to work with the bike sharing services that the plugin 
+> supports.
