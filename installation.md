@@ -2,7 +2,7 @@
   plugin file and follow the prompts. Presently, the plugin contains functionality for bike sharing services that follow
   the GBFS (General Bike Share Feed Specification) data structure.
 
-  - As of 2022-05-18, the plugin supports about 650 sharing services.
+  - As of 2023-12-28, the plugin supports over 900 sharing services.
 
   The plugin supports only one service at a time--but a theoretically unlimited number of stations in that service--and
   the operation of the plugin is very simple.
