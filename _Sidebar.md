@@ -7,7 +7,6 @@
 [feature requests](https://github.com/DaveL17/BikeShare/wiki/features_and_bugs)  
 [frequently asked questions](https://github.com/DaveL17/BikeShare/wiki/frequently_asked_questions)  
 [forum](http://forums.indigodomo.com/viewforum.php?f=158)  
-[faqs](https://github.com/DaveL17/BikeShare/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/BikeShare/wiki/installation)  
 [menu items](https://github.com/DaveL17/BikeShare/wiki/menu_items)  
 [privacy](https://github.com/DaveL17/BikeShare/wiki/privacy)  
