@@ -1,4 +1,4 @@
-![Menu Items](img/img_plugin_menu_items.png)
+<img align="right" src="https://github.com/DaveL17/BikeShare/wiki/img/img_plugin_menu_items.png">
 
 The following description assumes that you have the plugin enabled in Indigo.
 
