@@ -1,6 +1,6 @@
 ![Plugin Configuration](img/img_bike_share_config.png)
 
-There are a few custom menu items for the Bike Share plugin:
+There are a few custom menu items for the BikeShare plugin:
 
 ### Language
   The GBFS standard allows for sharing services to provide their data in multiple languages. The plugin supports this 
@@ -11,7 +11,7 @@ There are a few custom menu items for the Bike Share plugin:
 > translation services on its own. It is up to the sharing service to provide multilingual data.
 
 ### System
-  The Bike Share plugin supports a select group of bike sharing services that provide data in a particular format. The 
+  The BikeShare plugin supports a select group of bike sharing services that provide data in a particular format. The 
   dropdown menu provides all known sharing services that are compatible with the plugin. This can include bicycles, 
   scooters and other sharing services.
 

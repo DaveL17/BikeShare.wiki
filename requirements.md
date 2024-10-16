@@ -1,4 +1,4 @@
-  The Bike Share plugin requires system resources that should be available with newer OS X installations and should run 
+  The BikeShare plugin requires system resources that should be available with newer OS X installations and should run 
   "out of the box". I can't guarantee compatibility with older versions of the resources listed below, but I will do my 
   best to keep on top of any changes to OS X or Indigo that might affect the plugin's operation going forward.
 
