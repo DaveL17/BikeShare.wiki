@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/DaveL17/BikeShare/wiki/img/img_plugin_menu_items.png">
+<img align="right" src="https://github.com/DaveL17/BikeShare/wiki/img/img_plugin_menu_items.png" alt="Plugin Menu Items">
 
 The following description assumes that you have the plugin enabled in Indigo.
 
