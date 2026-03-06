@@ -1,7 +1,7 @@
 You can invoke plugin actions through Python code using the steps outlined below. Each action may be different in the 
 way the method is used, so it's best to follow the steps for that particular action.
 
-The bundle identifier for the Matplotlib plugin is:
+The bundle identifier for the BikeShare plugin is:
 `com.fogbert.indigoplugin.bikeShare`
 
 ---

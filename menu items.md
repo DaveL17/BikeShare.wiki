@@ -34,8 +34,12 @@ activated from the Indigo "Manage Plugins" menu*.
 
   Clicking that menu item will send you to this wiki.
 
-### Disable/Enable All Plugin Devices  
-  These two menus items can be used to quickly enable (or disable) all Bike Share plugin devices.
+### Display Plugin Information
+  This menu item writes information about the plugin environment (version, Indigo version, system info, etc.) to the
+  Indigo Events log.
+
+### Disable/Enable All Plugin Devices
+  These two menu items can be used to quickly enable (or disable) all Bike Share plugin devices.
 
 ### Refresh Data Now  
   This menu item will cause the plugin to initiate a refresh cycle outside the scheduled update.
