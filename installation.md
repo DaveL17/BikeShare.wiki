@@ -2,7 +2,8 @@
   plugin file and follow the prompts. Presently, the plugin contains functionality for bike sharing services that follow
   the GBFS (General Bike Share Feed Specification) data structure.
 
-  - As of 2023-12-28, the plugin supports over 900 sharing services.
+  - The plugin supports hundreds of sharing services, with the current list fetched automatically from the GBFS system
+    registry.
 
   The plugin supports only one service at a time--but a theoretically unlimited number of stations in that service--and
   the operation of the plugin is very simple.
@@ -16,5 +17,5 @@
 
   This plugin is useful for things like:
 
-  Triggers: "Alert me when available bikes drops below a threshold." Control Pages: adding the number of available bikes
-  to a control page.
+  - **Triggers**: "Alert me when available bikes drop below a threshold."
+  - **Control Pages**: Adding the number of available bikes to a control page.

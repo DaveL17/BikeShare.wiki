@@ -29,7 +29,7 @@ activated from the Indigo "Manage Plugins" menu*.
 ### Copy Plugin ID
   This will copy the plugin's Indigo ID to the clipboard. (It's `com.fogbert.indigoplugin.bikeShare`)
 
-### About BikeShare v2022.0.1 
+### About BikeShare v2025.2.3
   (or whatever version you're running.)
 
   Clicking that menu item will send you to this wiki.

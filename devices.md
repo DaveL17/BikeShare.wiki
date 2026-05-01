@@ -1,14 +1,14 @@
 ![Plugin Configuration](img/img_bike_share_device_config.png)
 
 ### Bike Share Station Device
-  There is presently one type of Bike Share device. Each device represents one station within the bike sharing service
-  (stations represent each bike sharing location and docks represent the bike slots at each station). Configuring devices
-  is very straightforward.
+There is presently one type of Bike Share device. Each device represents one station within the bike sharing service
+(stations represent each bike sharing location and docks represent the bike slots at each station). Configuring
+devices is very straightforward.
 
-  - Create a new device and open the Edit Device Settings window.
-  - Select the station from the list of available stations.
+- Create a new device and open the Edit Device Settings window.
+- Select the station from the list of available stations.
 
-  That's it! The next time the plugin refreshes, information about the station will be available throughout Indigo.
+That's it! The next time the plugin refreshes, information about the station will be available throughout Indigo.
 
 ### Device States
 
@@ -32,4 +32,5 @@ Each Bike Share Station device exposes the following states:
 | `onOffState` | Boolean | True if the station is actively renting; False otherwise |
 | `businessHours` | Boolean | True if the current time is within the configured update window |
 
-> Note: Not all sharing services populate every field. States that are not provided by the service will show as `Unknown`.
+> Note: Not all sharing services populate every field. States that are not provided by the service will show as
+> `Unknown`.

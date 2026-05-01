@@ -10,7 +10,7 @@ The bundle identifier for the BikeShare plugin is:
   You can invoke the Indigo Action item <kbd>Refresh Bike Data</kbd> through a simple Python script:
 
 ```python
-plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.bikeShare")
+plugin = indigo.server.getPlugin("com.fogbert.indigoplugin.bikeShare")
 plugin.executeAction("refresh_bike_data")
 ```
 
