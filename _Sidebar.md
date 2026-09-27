@@ -13,5 +13,4 @@
 [requirements](https://github.com/DaveL17/BikeShare/wiki/requirements)  
 [scripting](https://github.com/DaveL17/BikeShare/wiki/scripting)  
 [triggers](https://github.com/DaveL17/BikeShare/wiki/triggers)  
-[testimonials](https://github.com/DaveL17/BikeShare/wiki/testimonials)  
 [tutorials](https://github.com/DaveL17/BikeShare/wiki/tutorials)  
